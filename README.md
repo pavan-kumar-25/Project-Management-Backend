@@ -23,8 +23,6 @@ Frontend talks to this API at `http://localhost:8000`.
 ## Git
 Remote: `https://github.com/pavan-kumar-25/Project-Management-Backend.git`
 
-
-
 ## Structure
 ```
 app/
