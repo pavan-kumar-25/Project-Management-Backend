@@ -23,6 +23,8 @@ Frontend talks to this API at `http://localhost:8000`.
 ## Git
 Remote: `https://github.com/pavan-kumar-25/Project-Management-Backend.git`
 
+If a local-only file or note is committed, follow [`docs/git-history-cleanup.md`](docs/git-history-cleanup.md). A new commit is not enough after the old history is already on GitHub.
+
 ## Structure
 ```
 app/
